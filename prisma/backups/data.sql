@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict TeYr9OA3yc19qnjGQQd7dhoWKA8rlCAgOcFxR6e3nGCxnTsTW7gj22szHYYOsm1
+-- \restrict XNoycAyf0QdLDcoXXKyNNcI8mD9yqdrO4T4kU58sQz3r5ao1fuUu2Cfc8vFMiQn
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -58,8 +58,8 @@ COPY "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_pas
 00000000-0000-0000-0000-000000000000	0a4467f5-c6a0-4c35-8a6a-4eea1a220f0c	authenticated	authenticated	ra.dit@outlook.com	$2a$10$K02zURCgdFmA4drPe4AFleBwbtYCT3OvPHf/XO1hufF/l8SBzYjPC	2026-10-06 19:54:51.880069+07	\N		\N		\N			\N	2026-10-06 19:58:36.047214+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-10-06 19:54:51.863039+07	2026-10-06 19:58:36.08319+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	9cc4f707-42ad-4005-9edb-b0aee7921de4	authenticated	authenticated	shirokuro9029@gmail.com	$2a$10$yVFHVePanDhCmtAqw3wHqeu9sfh.tpkKjfjtuifYVRSB0RCkh/HSW	2026-09-22 23:19:02.229655+07	\N		\N		\N			\N	2026-11-10 14:16:29.884083+07	{"provider": "email", "providers": ["email"]}	{"sub": "9cc4f707-42ad-4005-9edb-b0aee7921de4", "email": "shirokuro9029@gmail.com", "username": "tester", "email_verified": true, "phone_verified": false}	\N	2026-09-22 23:18:03.009289+07	2026-11-10 14:16:29.903594+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	543c1512-85e1-49e3-803c-463e9dea8091	authenticated	authenticated	witheldkirino@gmail.com	$2a$10$5Di8PrFWu3c9ZoImRVP1IuLi52pVOClXLikQu4sDnFm58WRJe1tba	2026-10-05 15:58:42.011274+07	\N		2026-10-05 15:58:22.753882+07		\N			\N	2026-10-05 15:59:51.882919+07	{"provider": "email", "providers": ["email"]}	{"sub": "543c1512-85e1-49e3-803c-463e9dea8091", "email": "witheldkirino@gmail.com", "username": "witheld", "email_verified": true, "phone_verified": false}	\N	2026-10-05 15:58:22.626768+07	2026-10-08 10:51:10.499029+07	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-11-24 19:51:05.102195+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	126faf31-b09e-4087-a462-540d81a3131e	authenticated	authenticated	ibay@gmail.com	$2a$10$4IP.woJfw0FMAABpT.pNm.CuKA3j8MygJ2fsVn/RTt4cvJP5TQgO6	2026-09-25 23:44:17.000423+07	\N		\N		\N			\N	2026-10-03 06:22:37.162646+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-09-25 23:44:16.981176+07	2026-10-03 18:43:58.338001+07	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-11-30 04:17:02.814657+07	\N	\N			\N		0	\N		\N	f	\N	f
 \.
 
 
@@ -109,9 +109,9 @@ c7b199d8-a5ff-4805-97ef-525a4bdd7c41	543c1512-85e1-49e3-803c-463e9dea8091	2026-1
 72da545f-0dca-461c-9876-96001d717b23	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-10-12 11:56:01.825388+07	2026-11-05 12:10:06.311524+07	\N	aal1	\N	2026-11-05 05:10:06.310821	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	182.253.124.107	\N	\N	\N	\N	\N
 feaec2ad-02db-41eb-ba8c-19a1459c8412	126faf31-b09e-4087-a462-540d81a3131e	2026-10-03 06:22:37.163993+07	2026-10-03 18:43:58.359937+07	\N	aal1	\N	2026-10-03 11:43:58.359833	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Mobile Safari/537.36	182.5.136.140	\N	\N	\N	\N	\N
 6b7d4363-3347-4b26-ad1f-b6697c105640	0a4467f5-c6a0-4c35-8a6a-4eea1a220f0c	2026-10-06 19:58:36.050353+07	2026-10-06 19:58:36.050353+07	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 OPR/136.0.0.0	113.11.180.7	\N	\N	\N	\N	\N
-f8f3e71f-1359-4a25-9faa-c4c9134c8ae4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20 09:23:25.471+07	2026-11-24 19:51:05.131048+07	\N	aal1	\N	2026-11-24 12:51:05.130925	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	103.168.46.121	\N	\N	\N	\N	\N
+9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 23:40:47.534652+07	2026-11-29 15:02:27.968248+07	\N	aal1	\N	2026-11-29 08:02:27.968109	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
+f8f3e71f-1359-4a25-9faa-c4c9134c8ae4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20 09:23:25.471+07	2026-11-30 04:17:02.839574+07	\N	aal1	\N	2026-11-29 21:17:02.839429	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	104.28.218.132	\N	\N	\N	\N	\N
 b7e5988f-18ed-449c-9f24-3337d5a22886	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 12:13:45.42594+07	2026-10-09 13:33:38.852689+07	\N	aal1	\N	2026-10-09 06:33:38.852567	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36	114.122.85.26	\N	\N	\N	\N	\N
-9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 23:40:47.534652+07	2026-11-19 23:40:47.534652+07	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
 42844aca-d4d4-4aa9-afab-ef89dbd8535f	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 19:36:04.233014+07	2026-11-20 01:17:55.627049+07	\N	aal1	\N	2026-11-19 18:17:55.626911	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
 959f43c6-6237-456c-97be-763a47c213a0	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 21:18:00.380329+07	2026-10-16 10:13:24.152877+07	\N	aal1	\N	2026-10-16 03:13:24.152749	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36	36.50.219.31	\N	\N	\N	\N	\N
 d7ff56ee-1217-48b9-b2f4-daffe4309e2c	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-09 16:05:22.020581+07	2026-10-31 12:26:52.654588+07	\N	aal1	\N	2026-10-31 05:26:52.654408	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36	36.50.219.27	\N	\N	\N	\N	\N
@@ -335,7 +335,6 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	385	tvd7c3ulx55j	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-19 21:52:15.326631+07	2026-11-19 22:50:47.303723+07	wnwt3ml6pnki	42844aca-d4d4-4aa9-afab-ef89dbd8535f
 00000000-0000-0000-0000-000000000000	337	fnc4x7df6hi5	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	t	2026-11-02 20:16:37.580684+07	2026-11-03 08:00:52.999111+07	6f2dp2fndk2z	25b833cc-0f00-4a41-89f5-e84af142bf86
 00000000-0000-0000-0000-000000000000	339	c4ncghrmkn6a	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	f	2026-11-03 08:00:53.02137+07	2026-11-03 08:00:53.02137+07	fnc4x7df6hi5	25b833cc-0f00-4a41-89f5-e84af142bf86
-00000000-0000-0000-0000-000000000000	387	ewemmvdsalje	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-11-19 23:40:47.557458+07	2026-11-19 23:40:47.557458+07	\N	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
 00000000-0000-0000-0000-000000000000	386	lh3ytbyrc2ou	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-19 22:50:47.326144+07	2026-11-19 23:53:45.240271+07	tvd7c3ulx55j	42844aca-d4d4-4aa9-afab-ef89dbd8535f
 00000000-0000-0000-0000-000000000000	388	kzonaitw6vyq	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-19 23:53:45.252933+07	2026-11-20 01:17:55.573521+07	lh3ytbyrc2ou	42844aca-d4d4-4aa9-afab-ef89dbd8535f
 00000000-0000-0000-0000-000000000000	389	d5ffrbkewe4x	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-11-20 01:17:55.594941+07	2026-11-20 01:17:55.594941+07	kzonaitw6vyq	42844aca-d4d4-4aa9-afab-ef89dbd8535f
@@ -352,7 +351,11 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	398	2gpfnhhwsubl	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-24 04:02:23.543393+07	2026-11-24 10:41:57.038456+07	u7skgx3vaydk	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	399	ioqb3nzj5kzp	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-24 10:41:57.060402+07	2026-11-24 14:26:42.090034+07	2gpfnhhwsubl	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	400	4nxnze23b46b	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-24 14:26:42.115986+07	2026-11-24 19:51:05.052456+07	ioqb3nzj5kzp	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
-00000000-0000-0000-0000-000000000000	401	ghfo5pn3z4la	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-11-24 19:51:05.083714+07	2026-11-24 19:51:05.083714+07	4nxnze23b46b	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	387	ewemmvdsalje	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-19 23:40:47.557458+07	2026-11-29 15:02:27.896532+07	\N	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
+00000000-0000-0000-0000-000000000000	402	ocq53eumc25n	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-11-29 15:02:27.92623+07	2026-11-29 15:02:27.92623+07	ewemmvdsalje	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
+00000000-0000-0000-0000-000000000000	401	ghfo5pn3z4la	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-24 19:51:05.083714+07	2026-11-29 23:55:59.79832+07	4nxnze23b46b	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	403	ouaiiexs6aqn	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-29 23:55:59.819087+07	2026-11-30 04:17:02.768467+07	ghfo5pn3z4la	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	404	shek3ndo4ld2	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-11-30 04:17:02.798082+07	2026-11-30 04:17:02.798082+07	ouaiiexs6aqn	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 \.
 
 
@@ -742,6 +745,7 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 431	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-23	expense	Lainnya	18600.00	Cash	Kirim jlpt rizki jnt	2026-11-24 04:03:27.366309+07
 432	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-23	expense	Kuliner	9000.00	Cash	Dumdum milktea indomaret	2026-11-24 04:04:22.502872+07
 433	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-23	expense	Transportasi	22000.00	Cash	Bensin buat ke dika cleaning pc	2026-11-24 04:05:07.050653+07
+440	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-30	expense	Token Listrik	22500.00	E-Wallet	Token listrik 20rb	2026-11-30 05:05:41.195753+07
 242	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-10	expense	Kuliner	60000.00	Transfer Bank	Cookies josep	2026-10-10 22:02:24.05963+07
 343	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-10-27	expense	Makanan	13000.00	Cash	Soto	2026-10-27 10:25:13.335517+07
 205	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-09	income	Lainnya	150000.00	Transfer Bank	dari ayah buat beli telor sama pegangan	2026-10-09 06:01:52.352308+07
@@ -856,6 +860,7 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 411	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-16	expense	Belanja	32662.00	Cash	telor 6, sosis 2, saos belibis	2026-11-16 22:34:34.491036+07
 422	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20	expense	Tagihan	11100.00	E-Wallet	Beli kuota 5gb 3hari	2026-11-21 07:37:34.825238+07
 429	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-21	expense	Lainnya	18900.00	Cash	Beli jas hujan indomaret	2026-11-22 00:45:11.327893+07
+437	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-28	income	Bonus	150000.00	Cash	dari mamah buat pegangan	2026-11-29 15:02:48.53653+07
 232	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-10	expense	Kuliner	20000.00	Cash	susu 2 liter	2026-10-10 13:13:59.859258+07
 84	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08	income	Belanja	46000000.00	Transfer Bank	\N	2026-10-08 12:18:46.739952+07
 303	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-19	expense	Kuliner	72500.00	Transfer Bank	bolu susu lembang + admin bri	2026-10-19 10:26:27.377757+07
@@ -900,6 +905,8 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 418	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19	expense	Transportasi	25000.00	Cash	bensin ke kampus	2026-11-19 23:42:54.369953+07
 423	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20	expense	Transportasi	3000.00	Cash	Parkir fcl gladi resik	2026-11-21 07:40:21.118605+07
 430	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-22	expense	Lainnya	30000.00	Cash	Dipake mamah aman	2026-11-23 16:36:46.045275+07
+438	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-29	expense	Kuliner	40000.00	Cash	Green tea dan cheesecake haha kohi	2026-11-29 23:56:27.190955+07
+439	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-29	expense	Transportasi	20000.00	Cash	Bensin pulang dr haha kohi	2026-11-29 23:56:45.506876+07
 \.
 
 
@@ -919,9 +926,9 @@ COPY "public"."recurring_transaction_runs" ("id", "user_id", "recurring_transact
 --
 
 COPY "public"."transaction_submission_limits" ("user_id", "last_submitted_at") FROM stdin;
+27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-30 05:05:41.195753+07
 9cc4f707-42ad-4005-9edb-b0aee7921de4	2026-11-10 14:11:49.657397+07
 5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-11-02 20:17:35.316089+07
-27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-24 20:14:37.991954+07
 \.
 
 
@@ -1053,7 +1060,7 @@ COPY "public"."user_categories" ("user_id", "category_id", "custom_name", "type"
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 401, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 404, true);
 
 
 --
@@ -1102,13 +1109,13 @@ SELECT pg_catalog.setval('"public"."recurring_transactions_id_seq"', 8, true);
 -- Name: transactions_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('"public"."transactions_id_seq"', 436, true);
+SELECT pg_catalog.setval('"public"."transactions_id_seq"', 440, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict TeYr9OA3yc19qnjGQQd7dhoWKA8rlCAgOcFxR6e3nGCxnTsTW7gj22szHYYOsm1
+-- \unrestrict XNoycAyf0QdLDcoXXKyNNcI8mD9yqdrO4T4kU58sQz3r5ao1fuUu2Cfc8vFMiQn
 
 RESET ALL;
