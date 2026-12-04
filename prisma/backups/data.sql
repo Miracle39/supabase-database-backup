@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict wtEyW3D9rU7N2BaHqnVkxeyPVZofXqyLzcQykoDXVPx21Ktc1tB51x2S1TSB7hf
+-- \restrict aWhjeq8IiYbXhWqNvU4XMPntCkgv3aJUbuP5ubdgrmQ4oQcvPjgEtQZm7YMwXLl
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -58,8 +58,8 @@ COPY "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_pas
 00000000-0000-0000-0000-000000000000	0a4467f5-c6a0-4c35-8a6a-4eea1a220f0c	authenticated	authenticated	ra.dit@outlook.com	$2a$10$K02zURCgdFmA4drPe4AFleBwbtYCT3OvPHf/XO1hufF/l8SBzYjPC	2026-10-06 19:54:51.880069+07	\N		\N		\N			\N	2026-10-06 19:58:36.047214+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-10-06 19:54:51.863039+07	2026-10-06 19:58:36.08319+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	9cc4f707-42ad-4005-9edb-b0aee7921de4	authenticated	authenticated	shirokuro9029@gmail.com	$2a$10$yVFHVePanDhCmtAqw3wHqeu9sfh.tpkKjfjtuifYVRSB0RCkh/HSW	2026-09-22 23:19:02.229655+07	\N		\N		\N			\N	2026-11-10 14:16:29.884083+07	{"provider": "email", "providers": ["email"]}	{"sub": "9cc4f707-42ad-4005-9edb-b0aee7921de4", "email": "shirokuro9029@gmail.com", "username": "tester", "email_verified": true, "phone_verified": false}	\N	2026-09-22 23:18:03.009289+07	2026-11-10 14:16:29.903594+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	543c1512-85e1-49e3-803c-463e9dea8091	authenticated	authenticated	witheldkirino@gmail.com	$2a$10$5Di8PrFWu3c9ZoImRVP1IuLi52pVOClXLikQu4sDnFm58WRJe1tba	2026-10-05 15:58:42.011274+07	\N		2026-10-05 15:58:22.753882+07		\N			\N	2026-10-05 15:59:51.882919+07	{"provider": "email", "providers": ["email"]}	{"sub": "543c1512-85e1-49e3-803c-463e9dea8091", "email": "witheldkirino@gmail.com", "username": "witheld", "email_verified": true, "phone_verified": false}	\N	2026-10-05 15:58:22.626768+07	2026-10-08 10:51:10.499029+07	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-12-03 21:33:39.124647+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	126faf31-b09e-4087-a462-540d81a3131e	authenticated	authenticated	ibay@gmail.com	$2a$10$4IP.woJfw0FMAABpT.pNm.CuKA3j8MygJ2fsVn/RTt4cvJP5TQgO6	2026-09-25 23:44:17.000423+07	\N		\N		\N			\N	2026-10-03 06:22:37.162646+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-09-25 23:44:16.981176+07	2026-10-03 18:43:58.338001+07	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-12-01 12:38:05.504295+07	\N	\N			\N		0	\N		\N	f	\N	f
 \.
 
 
@@ -110,8 +110,8 @@ c7b199d8-a5ff-4805-97ef-525a4bdd7c41	543c1512-85e1-49e3-803c-463e9dea8091	2026-1
 feaec2ad-02db-41eb-ba8c-19a1459c8412	126faf31-b09e-4087-a462-540d81a3131e	2026-10-03 06:22:37.163993+07	2026-10-03 18:43:58.359937+07	\N	aal1	\N	2026-10-03 11:43:58.359833	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Mobile Safari/537.36	182.5.136.140	\N	\N	\N	\N	\N
 6b7d4363-3347-4b26-ad1f-b6697c105640	0a4467f5-c6a0-4c35-8a6a-4eea1a220f0c	2026-10-06 19:58:36.050353+07	2026-10-06 19:58:36.050353+07	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 OPR/136.0.0.0	113.11.180.7	\N	\N	\N	\N	\N
 9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 23:40:47.534652+07	2026-11-29 15:02:27.968248+07	\N	aal1	\N	2026-11-29 08:02:27.968109	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
-f8f3e71f-1359-4a25-9faa-c4c9134c8ae4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20 09:23:25.471+07	2026-12-01 12:38:05.530644+07	\N	aal1	\N	2026-12-01 05:38:05.529942	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	104.28.250.135	\N	\N	\N	\N	\N
 b7e5988f-18ed-449c-9f24-3337d5a22886	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 12:13:45.42594+07	2026-10-09 13:33:38.852689+07	\N	aal1	\N	2026-10-09 06:33:38.852567	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36	114.122.85.26	\N	\N	\N	\N	\N
+f8f3e71f-1359-4a25-9faa-c4c9134c8ae4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20 09:23:25.471+07	2026-12-03 21:33:39.143874+07	\N	aal1	\N	2026-12-03 14:33:39.143758	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	103.157.48.15	\N	\N	\N	\N	\N
 42844aca-d4d4-4aa9-afab-ef89dbd8535f	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 19:36:04.233014+07	2026-11-20 01:17:55.627049+07	\N	aal1	\N	2026-11-19 18:17:55.626911	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
 959f43c6-6237-456c-97be-763a47c213a0	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 21:18:00.380329+07	2026-10-16 10:13:24.152877+07	\N	aal1	\N	2026-10-16 03:13:24.152749	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36	36.50.219.31	\N	\N	\N	\N	\N
 d7ff56ee-1217-48b9-b2f4-daffe4309e2c	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-09 16:05:22.020581+07	2026-10-31 12:26:52.654588+07	\N	aal1	\N	2026-10-31 05:26:52.654408	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36	36.50.219.27	\N	\N	\N	\N	\N
@@ -357,7 +357,9 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	403	ouaiiexs6aqn	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-29 23:55:59.819087+07	2026-11-30 04:17:02.768467+07	ghfo5pn3z4la	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	404	shek3ndo4ld2	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-11-30 04:17:02.798082+07	2026-12-01 05:11:18.787073+07	ouaiiexs6aqn	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	405	lxrp2joasi33	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-01 05:11:18.817309+07	2026-12-01 12:38:05.468718+07	shek3ndo4ld2	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
-00000000-0000-0000-0000-000000000000	406	sfbuor3vackx	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-12-01 12:38:05.494301+07	2026-12-01 12:38:05.494301+07	lxrp2joasi33	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	406	sfbuor3vackx	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-01 12:38:05.494301+07	2026-12-03 16:43:37.703451+07	lxrp2joasi33	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	407	podw4aiwz45r	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-03 16:43:37.728959+07	2026-12-03 21:33:39.090936+07	sfbuor3vackx	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	408	t4naomzsgz4t	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-12-03 21:33:39.117959+07	2026-12-03 21:33:39.117959+07	podw4aiwz45r	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 \.
 
 
@@ -622,9 +624,9 @@ COPY "public"."profiles" ("id", "username", "created_at") FROM stdin;
 
 COPY "public"."recurring_transactions" ("id", "user_id", "name", "type", "category", "amount", "payment_method", "note", "day_of_month", "start_date", "end_date", "active", "created_at") FROM stdin;
 5	0941d6f4-4f0d-4dd1-8ca2-70fa36b59ccd	ngewe anime	expense	Belanja	150000.00	Transfer Bank	ngewe anime	1	2026-10-08	\N	t	2026-10-08 12:31:38.925404+07
-6	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	Bayar My Republic	expense	Tagihan	250000.00	Transfer Bank	Tagihan Internet Bulanan	1	2026-11-01	\N	t	2026-10-08 21:28:39.135897+07
 7	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	Kuota Pascabayar telkomsel	expense	Tagihan	88800.00	Transfer Bank	kuota internet	20	2026-10-20	\N	t	2026-10-08 21:29:34.470673+07
 8	9cc4f707-42ad-4005-9edb-b0aee7921de4	internet	expense	Tagihan	233500.00	Kartu Debit	tagin internet	1	2026-11-01	\N	t	2026-11-09 14:49:02.270975+07
+10	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	My republic	expense	Tagihan	255300.00	Transfer Bank	Republic	1	2026-12-01	\N	t	2026-12-03 16:46:54.03412+07
 \.
 
 
@@ -782,6 +784,7 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 420	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20	income	Bonus	100000.00	Transfer Bank	Dari ayah buat pegangan	2026-11-21 03:15:20.357179+07
 425	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20	expense	Kuliner	8900.00	E-Wallet	Dumdum milk tea indomaret	2026-11-21 07:44:12.076952+07
 434	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-24	income	Gaji	150000.00	Transfer Bank	Cleaning pc mahardika	2026-11-24 14:27:41.250171+07
+441	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-12-03	income	Bonus	250000.00	Transfer Bank	Dari ayah buat bayar wifi	2026-12-03 16:44:20.769018+07
 321	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-24	income	Investasi	150000.00	Cash	Dari mamah buat bekel	2026-10-25 05:37:00.352798+07
 206	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-09	expense	Kuliner	10000.00	Cash	Nasi kuning sama gorengan	2026-10-09 07:01:45.245001+07
 344	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-27	expense	Transportasi	20000.00	QRIS	Bensin buat foto meganeco	2026-10-27 13:49:52.781105+07
@@ -824,6 +827,7 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 428	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-21	expense	Lainnya	100000.00	Transfer Bank	Fee ibay foto wisuda	2026-11-22 00:44:36.581093+07
 435	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-24	expense	Transportasi	35000.00	Cash	Bensin ke ibay dari dika	2026-11-24 20:14:15.658693+07
 436	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-24	expense	Kuliner	9500.00	Cash	Dumdum milktea indomaret	2026-11-24 20:14:37.991954+07
+442	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-12-03	expense	Tagihan	255300.00	Transfer Bank	Republic • Transaksi berulang: My republic	2026-12-03 16:46:59.605047+07
 322	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-24	expense	Kuliner	20000.00	Cash	D fio tianlala ciwalk	2026-10-25 05:37:16.35111+07
 340	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-24	expense	Kuliner	10000.00	Cash	ke ibay beli pink lava	2026-10-27 09:33:00.209942+07
 345	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-10-27	expense	Comifuro	80000.00	Transfer Bank	Postcard Freebies	2026-10-27 16:49:11.330098+07
@@ -863,6 +867,7 @@ COPY "public"."transactions" ("id", "user_id", "transaction_date", "type", "cate
 422	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20	expense	Tagihan	11100.00	E-Wallet	Beli kuota 5gb 3hari	2026-11-21 07:37:34.825238+07
 429	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-21	expense	Lainnya	18900.00	Cash	Beli jas hujan indomaret	2026-11-22 00:45:11.327893+07
 437	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-28	income	Bonus	150000.00	Cash	dari mamah buat pegangan	2026-11-29 15:02:48.53653+07
+443	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-12-03	expense	Tagihan	15000.00	Transfer Bank	Admin bca	2026-12-03 21:33:55.059394+07
 232	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-10	expense	Kuliner	20000.00	Cash	susu 2 liter	2026-10-10 13:13:59.859258+07
 84	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08	income	Belanja	46000000.00	Transfer Bank	\N	2026-10-08 12:18:46.739952+07
 303	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-10-19	expense	Kuliner	72500.00	Transfer Bank	bolu susu lembang + admin bri	2026-10-19 10:26:27.377757+07
@@ -920,6 +925,7 @@ COPY "public"."recurring_transaction_runs" ("id", "user_id", "recurring_transact
 4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	7	2026-10-01	\N	2026-10-27 09:44:57.042185+07
 5	9cc4f707-42ad-4005-9edb-b0aee7921de4	8	2026-11-01	394	2026-11-09 14:49:03.892594+07
 7	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	7	2026-11-01	421	2026-11-21 07:35:26.280824+07
+8	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	10	2026-12-01	442	2026-12-03 16:46:59.590145+07
 \.
 
 
@@ -928,7 +934,7 @@ COPY "public"."recurring_transaction_runs" ("id", "user_id", "recurring_transact
 --
 
 COPY "public"."transaction_submission_limits" ("user_id", "last_submitted_at") FROM stdin;
-27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-30 05:05:41.195753+07
+27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-12-03 21:33:55.059394+07
 9cc4f707-42ad-4005-9edb-b0aee7921de4	2026-11-10 14:11:49.657397+07
 5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-11-02 20:17:35.316089+07
 \.
@@ -1062,7 +1068,7 @@ COPY "public"."user_categories" ("user_id", "category_id", "custom_name", "type"
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 406, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 408, true);
 
 
 --
@@ -1097,27 +1103,27 @@ SELECT pg_catalog.setval('"public"."financial_goals_id_seq"', 3, true);
 -- Name: recurring_transaction_runs_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('"public"."recurring_transaction_runs_id_seq"', 7, true);
+SELECT pg_catalog.setval('"public"."recurring_transaction_runs_id_seq"', 8, true);
 
 
 --
 -- Name: recurring_transactions_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('"public"."recurring_transactions_id_seq"', 8, true);
+SELECT pg_catalog.setval('"public"."recurring_transactions_id_seq"', 10, true);
 
 
 --
 -- Name: transactions_id_seq; Type: SEQUENCE SET; Schema: public; Owner: postgres
 --
 
-SELECT pg_catalog.setval('"public"."transactions_id_seq"', 440, true);
+SELECT pg_catalog.setval('"public"."transactions_id_seq"', 443, true);
 
 
 --
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict wtEyW3D9rU7N2BaHqnVkxeyPVZofXqyLzcQykoDXVPx21Ktc1tB51x2S1TSB7hf
+-- \unrestrict aWhjeq8IiYbXhWqNvU4XMPntCkgv3aJUbuP5ubdgrmQ4oQcvPjgEtQZm7YMwXLl
 
 RESET ALL;
