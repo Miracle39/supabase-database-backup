@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict ng10YnamqBIxKEmmA3fxANLUUAHY20lWSFTaizDHQQ2lNALh7GKDdSAKO7ofu9t
+-- \restrict Wdjo0oP27oKceNFx9ky8HcQuB5savLO5o1bsdxxm4gtHYdefCNxgJ6CrdHMHM3W
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -57,9 +57,9 @@ COPY "auth"."users" ("instance_id", "id", "aud", "role", "email", "encrypted_pas
 00000000-0000-0000-0000-000000000000	71532f37-a14c-4909-b1fd-f499d8783a38	authenticated	authenticated	faharmp17@gmail.com	$2a$10$.5g2yt7xCrovu7viP8OdmunEoK25nzLRhy2h9hHlnFjbdrzvDeu66	2026-10-08 12:12:56.288449+07	\N		2026-10-08 12:12:33.304197+07		\N			\N	2026-10-09 16:05:22.019825+07	{"provider": "email", "providers": ["email"]}	{"sub": "71532f37-a14c-4909-b1fd-f499d8783a38", "email": "faharmp17@gmail.com", "username": "kurei shop", "email_verified": true, "phone_verified": false}	\N	2026-10-08 12:12:33.25404+07	2026-10-31 12:26:52.633692+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	0a4467f5-c6a0-4c35-8a6a-4eea1a220f0c	authenticated	authenticated	ra.dit@outlook.com	$2a$10$K02zURCgdFmA4drPe4AFleBwbtYCT3OvPHf/XO1hufF/l8SBzYjPC	2026-10-06 19:54:51.880069+07	\N		\N		\N			\N	2026-10-06 19:58:36.047214+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-10-06 19:54:51.863039+07	2026-10-06 19:58:36.08319+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	9cc4f707-42ad-4005-9edb-b0aee7921de4	authenticated	authenticated	shirokuro9029@gmail.com	$2a$10$yVFHVePanDhCmtAqw3wHqeu9sfh.tpkKjfjtuifYVRSB0RCkh/HSW	2026-09-22 23:19:02.229655+07	\N		\N		\N			\N	2026-11-10 14:16:29.884083+07	{"provider": "email", "providers": ["email"]}	{"sub": "9cc4f707-42ad-4005-9edb-b0aee7921de4", "email": "shirokuro9029@gmail.com", "username": "tester", "email_verified": true, "phone_verified": false}	\N	2026-09-22 23:18:03.009289+07	2026-11-10 14:16:29.903594+07	\N	\N			\N		0	\N		\N	f	\N	f
+00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-12-09 16:32:55.491084+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	543c1512-85e1-49e3-803c-463e9dea8091	authenticated	authenticated	witheldkirino@gmail.com	$2a$10$5Di8PrFWu3c9ZoImRVP1IuLi52pVOClXLikQu4sDnFm58WRJe1tba	2026-10-05 15:58:42.011274+07	\N		2026-10-05 15:58:22.753882+07		\N			\N	2026-10-05 15:59:51.882919+07	{"provider": "email", "providers": ["email"]}	{"sub": "543c1512-85e1-49e3-803c-463e9dea8091", "email": "witheldkirino@gmail.com", "username": "witheld", "email_verified": true, "phone_verified": false}	\N	2026-10-05 15:58:22.626768+07	2026-10-08 10:51:10.499029+07	\N	\N			\N		0	\N		\N	f	\N	f
 00000000-0000-0000-0000-000000000000	126faf31-b09e-4087-a462-540d81a3131e	authenticated	authenticated	ibay@gmail.com	$2a$10$4IP.woJfw0FMAABpT.pNm.CuKA3j8MygJ2fsVn/RTt4cvJP5TQgO6	2026-09-25 23:44:17.000423+07	\N		\N		\N			\N	2026-10-03 06:22:37.162646+07	{"provider": "email", "providers": ["email"]}	{"email_verified": true}	\N	2026-09-25 23:44:16.981176+07	2026-10-03 18:43:58.338001+07	\N	\N			\N		0	\N		\N	f	\N	f
-00000000-0000-0000-0000-000000000000	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	authenticated	authenticated	luqmankun9029@gmail.com	$2a$10$ZRDnTkXocOBpwbtV7S1ssObfPYhb8O12G7YPtfrJ9z4O1341kFos2	2026-09-24 02:26:44.882371+07	\N		\N		\N			\N	2026-11-20 09:23:25.470368+07	{"provider": "email", "providers": ["email"]}	{"username": "luqman", "email_verified": true}	\N	2026-09-24 02:26:44.830934+07	2026-12-07 03:19:41.279946+07	\N	\N			\N		0	\N		\N	f	\N	f
 \.
 
 
@@ -105,6 +105,7 @@ COPY "auth"."sessions" ("id", "user_id", "created_at", "updated_at", "factor_id"
 c7b199d8-a5ff-4805-97ef-525a4bdd7c41	543c1512-85e1-49e3-803c-463e9dea8091	2026-10-05 15:58:42.016484+07	2026-10-05 15:58:42.016484+07	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36	36.50.219.27	\N	\N	\N	\N	\N
 25b833cc-0f00-4a41-89f5-e84af142bf86	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-10-10 20:50:18.857707+07	2026-11-03 08:00:53.056979+07	\N	aal1	\N	2026-11-03 01:00:53.0568	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36	182.253.124.107	\N	\N	\N	\N	\N
 f8f3e71f-1359-4a25-9faa-c4c9134c8ae4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-20 09:23:25.471+07	2026-12-07 03:19:41.299349+07	\N	aal1	\N	2026-12-06 20:19:41.299236	Mozilla/5.0 (iPhone; CPU iPhone OS 18_7 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/27.2 Mobile/15E148 Safari/604.1	103.157.48.37	\N	\N	\N	\N	\N
+9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 23:40:47.534652+07	2026-12-09 16:32:55.519739+07	\N	aal1	\N	2026-12-09 09:32:55.519628	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	103.119.66.9	\N	\N	\N	\N	\N
 14d21d0a-fe16-436e-a3c2-ab8c03b8b489	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 12:12:56.299724+07	2026-10-08 12:12:56.299724+07	\N	aal1	\N	\N	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36	36.50.219.27	\N	\N	\N	\N	\N
 677bfaa6-6400-4715-b240-e0130219a9ea	0941d6f4-4f0d-4dd1-8ca2-70fa36b59ccd	2026-10-08 12:28:02.027481+07	2026-10-08 12:28:02.027481+07	\N	aal1	\N	\N	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/152.0.0.0 Safari/537.36 OPR/136.0.0.0	157.85.212.220	\N	\N	\N	\N	\N
 72da545f-0dca-461c-9876-96001d717b23	5bb36e5c-7283-4341-bc7f-de5b3c0fef5e	2026-10-12 11:56:01.825388+07	2026-11-05 12:10:06.311524+07	\N	aal1	\N	2026-11-05 05:10:06.310821	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36	182.253.124.107	\N	\N	\N	\N	\N
@@ -113,7 +114,6 @@ feaec2ad-02db-41eb-ba8c-19a1459c8412	126faf31-b09e-4087-a462-540d81a3131e	2026-1
 b7e5988f-18ed-449c-9f24-3337d5a22886	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 12:13:45.42594+07	2026-10-09 13:33:38.852689+07	\N	aal1	\N	2026-10-09 06:33:38.852567	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Mobile Safari/537.36	114.122.85.26	\N	\N	\N	\N	\N
 42844aca-d4d4-4aa9-afab-ef89dbd8535f	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 19:36:04.233014+07	2026-11-20 01:17:55.627049+07	\N	aal1	\N	2026-11-19 18:17:55.626911	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
 959f43c6-6237-456c-97be-763a47c213a0	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-08 21:18:00.380329+07	2026-10-16 10:13:24.152877+07	\N	aal1	\N	2026-10-16 03:13:24.152749	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/154.0.0.0 Safari/537.36	36.50.219.31	\N	\N	\N	\N	\N
-9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	2026-11-19 23:40:47.534652+07	2026-12-04 19:22:49.534895+07	\N	aal1	\N	2026-12-04 12:22:49.534776	Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36	104.28.218.132	\N	\N	\N	\N	\N
 d7ff56ee-1217-48b9-b2f4-daffe4309e2c	71532f37-a14c-4909-b1fd-f499d8783a38	2026-10-09 16:05:22.020581+07	2026-10-31 12:26:52.654588+07	\N	aal1	\N	2026-10-31 05:26:52.654408	Mozilla/5.0 (Linux; Android 10; K) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Mobile Safari/537.36	36.50.219.27	\N	\N	\N	\N	\N
 \.
 
@@ -265,6 +265,7 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	411	5objxq2b2et3	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-06 00:43:00.027537+07	2026-12-06 09:08:35.516489+07	saktggbiqe7k	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	215	4txqsih4tqkw	71532f37-a14c-4909-b1fd-f499d8783a38	t	2026-10-13 11:35:44.531904+07	2026-10-14 14:19:43.325977+07	b5qbnb63iskp	959f43c6-6237-456c-97be-763a47c213a0
 00000000-0000-0000-0000-000000000000	189	x4xur4jgzmc2	71532f37-a14c-4909-b1fd-f499d8783a38	t	2026-10-12 09:50:59.375935+07	2026-10-12 13:22:29.756834+07	aimuk4nnz5ke	959f43c6-6237-456c-97be-763a47c213a0
+00000000-0000-0000-0000-000000000000	415	4yeuekgl2qea	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-12-09 16:32:55.474726+07	2026-12-09 16:32:55.474726+07	yralutdg3o7v	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
 00000000-0000-0000-0000-000000000000	193	jco25ofteb3m	71532f37-a14c-4909-b1fd-f499d8783a38	t	2026-10-12 13:22:29.76821+07	2026-10-12 14:44:06.710519+07	x4xur4jgzmc2	959f43c6-6237-456c-97be-763a47c213a0
 00000000-0000-0000-0000-000000000000	232	grwxxe5vzb4g	71532f37-a14c-4909-b1fd-f499d8783a38	t	2026-10-14 19:37:31.392014+07	2026-10-14 20:40:15.04827+07	rkzfha2jmiir	959f43c6-6237-456c-97be-763a47c213a0
 00000000-0000-0000-0000-000000000000	194	okolx3gygc5s	71532f37-a14c-4909-b1fd-f499d8783a38	t	2026-10-12 14:44:06.726968+07	2026-10-12 16:15:28.650944+07	jco25ofteb3m	959f43c6-6237-456c-97be-763a47c213a0
@@ -364,8 +365,8 @@ COPY "auth"."refresh_tokens" ("instance_id", "id", "token", "user_id", "revoked"
 00000000-0000-0000-0000-000000000000	412	6xipiuhakmx2	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-06 09:08:35.537258+07	2026-12-06 23:55:39.800811+07	5objxq2b2et3	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	406	sfbuor3vackx	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-01 12:38:05.494301+07	2026-12-03 16:43:37.703451+07	lxrp2joasi33	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
 00000000-0000-0000-0000-000000000000	407	podw4aiwz45r	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-03 16:43:37.728959+07	2026-12-03 21:33:39.090936+07	sfbuor3vackx	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
-00000000-0000-0000-0000-000000000000	409	yralutdg3o7v	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	f	2026-12-04 19:22:49.488397+07	2026-12-04 19:22:49.488397+07	ocq53eumc25n	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
 00000000-0000-0000-0000-000000000000	413	2rhcmmedbmi4	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-06 23:55:39.832278+07	2026-12-07 03:19:41.246453+07	6xipiuhakmx2	f8f3e71f-1359-4a25-9faa-c4c9134c8ae4
+00000000-0000-0000-0000-000000000000	409	yralutdg3o7v	27d0f21a-efea-48e0-bc00-a1394c5dd3a8	t	2026-12-04 19:22:49.488397+07	2026-12-09 16:32:55.44541+07	ocq53eumc25n	9f6eb7b0-bcbb-49fb-a5ee-cdad2642cc1a
 \.
 
 
@@ -1085,7 +1086,7 @@ COPY "public"."user_categories" ("user_id", "category_id", "custom_name", "type"
 -- Name: refresh_tokens_id_seq; Type: SEQUENCE SET; Schema: auth; Owner: supabase_auth_admin
 --
 
-SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 414, true);
+SELECT pg_catalog.setval('"auth"."refresh_tokens_id_seq"', 415, true);
 
 
 --
@@ -1141,6 +1142,6 @@ SELECT pg_catalog.setval('"public"."transactions_id_seq"', 454, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict ng10YnamqBIxKEmmA3fxANLUUAHY20lWSFTaizDHQQ2lNALh7GKDdSAKO7ofu9t
+-- \unrestrict Wdjo0oP27oKceNFx9ky8HcQuB5savLO5o1bsdxxm4gtHYdefCNxgJ6CrdHMHM3W
 
 RESET ALL;
