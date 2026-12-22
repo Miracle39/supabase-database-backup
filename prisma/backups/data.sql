@@ -4,7 +4,7 @@ SET session_replication_role = replica;
 -- PostgreSQL database dump
 --
 
--- \restrict CyqiPYIcMK7dhxyc83OBrW61LY5QwhfB8IBfdHsURygwZxh4L4iQH1PJtnUiJcx
+-- \restrict wB1ThppFetAaDgknwSxrM6ypZd61pvLDQVzn8crKeeaz32WmebC5CYDraGGaF9c
 
 -- Dumped from database version 17.6
 -- Dumped by pg_dump version 17.12
@@ -1189,6 +1189,6 @@ SELECT pg_catalog.setval('"public"."transactions_id_seq"', 484, true);
 -- PostgreSQL database dump complete
 --
 
--- \unrestrict CyqiPYIcMK7dhxyc83OBrW61LY5QwhfB8IBfdHsURygwZxh4L4iQH1PJtnUiJcx
+-- \unrestrict wB1ThppFetAaDgknwSxrM6ypZd61pvLDQVzn8crKeeaz32WmebC5CYDraGGaF9c
 
 RESET ALL;
